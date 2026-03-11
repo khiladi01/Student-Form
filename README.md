@@ -84,7 +84,7 @@ npm install -g vercel
 vercel
 ```
 
-### Deploy on Netlify
+### Deploy on Vercel
 
 ```bash
 npm run build
@@ -105,7 +105,8 @@ npm run build
 
 ## 📸 Screenshots
 
-> Add screenshots here after deployment.
+> <img width="1918" height="869" alt="Screenshot 2026-03-12 005455" src="https://github.com/user-attachments/assets/d8b0d682-d4bd-422c-9f8b-722542666582" />
+
 
 ---
 
